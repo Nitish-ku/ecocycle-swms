@@ -1,0 +1,6 @@
+# Copy this file to "db.properties" (same folder) and fill in your own
+# MySQL credentials. db.properties is git-ignored on purpose — never commit
+# real passwords.
+db.url=jdbc:mysql://localhost:3306/ecocycle_db?useSSL=false&serverTimezone=UTC
+db.user=root
+db.password=your_mysql_password_here

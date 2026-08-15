@@ -1,0 +1,9 @@
+target/
+.idea/
+*.iml
+out/
+.DS_Store
+
+# Real DB credentials — never commit. Copy db.properties.example to
+# db.properties locally and fill in your own values.
+src/main/resources/db.properties
